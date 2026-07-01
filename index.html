@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- PDF JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-robot"></i>
+            AI Resume Analyzer
+        </div>
+
+        <button class="theme-btn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <h1>Analyze Your Resume with AI</h1>
+
+        <p>
+            Upload your resume and instantly receive an ATS score,
+            keyword analysis and personalized suggestions.
+        </p>
+
+    </section>
+
+    <!-- Upload -->
+
+    <section class="upload-section">
+
+        <div class="upload-card">
+
+            <i class="fa-solid fa-file-arrow-up upload-icon"></i>
+
+            <h2>Upload Resume</h2>
+
+            <p>Supported Format : PDF</p>
+
+            <input type="file"
+                id="resumeInput"
+                accept=".pdf">
+
+            <button id="analyzeBtn">
+                Analyze Resume
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Dashboard -->
+
+    <section class="dashboard">
+
+        <!-- Left -->
+
+        <div class="left-panel">
+
+            <!-- ATS -->
+
+            <div class="card">
+
+                <h2>ATS Score</h2>
+
+                <div class="circle">
+
+                    <span id="score">
+                        0
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- Skills -->
+
+            <div class="card">
+
+                <h2>Matched Skills</h2>
+
+                <ul id="matchedSkills">
+
+                </ul>
+
+            </div>
+
+            <!-- Missing -->
+
+            <div class="card">
+
+                <h2>Missing Skills</h2>
+
+                <ul id="missingSkills">
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Right -->
+
+        <div class="right-panel">
+
+            <!-- Suggestions -->
+
+            <div class="card">
+
+                <h2>Suggestions</h2>
+
+                <ul id="suggestions">
+
+                </ul>
+
+            </div>
+
+            <!-- Resume -->
+
+            <div class="card">
+
+                <h2>Extracted Resume Text</h2>
+
+                <textarea
+                    id="resumeText"
+                    readonly
+                    placeholder="Resume content will appear here...">
+                </textarea>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            AI Resume Analyzer © 2026
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
